@@ -1,0 +1,346 @@
+
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;   /* stops side movement */
+}
+
+
+
+
+.hero-img {
+  max-height: 350px;
+}
+.peach-btn {
+  background: #d97b66;
+  color: white;
+  padding: 10px 28px;
+  border-radius: 25px;
+}
+
+.peach-btn:hover {
+  background: #c65f4b;
+  color: white;
+}
+
+.intro-strip {
+  background: #fde4de;
+  font-weight: 500;
+}
+
+
+.occasion-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.occasion-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.occasion-card:hover img {
+  transform: scale(1.08);
+}
+
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.6));
+  color: white;
+  text-align: left;
+}
+
+
+.home-final {
+  background: #fff1ed;
+}
+
+
+.why-box {
+  padding: 25px;
+  border-radius: 14px;
+  background: #fff7f5;
+  transition: 0.3s;
+}
+
+.why-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+.why-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+
+.testimonials {
+  background: #fde4de;
+}
+
+.testimonial-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  font-style: italic;
+}
+
+
+
+
+
+/* HEADER */
+.services-header {
+  background: #fff7f5;
+}
+
+/* SERVICE CARDS */
+.service-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+  height: 100%;
+  border: 1px solid #f1e1dc;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+/* ICON */
+.service-icon {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+/* Full page center */
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff6f2, #ffe3d8);
+}
+
+/* Card styling */
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  border: none;
+  border-radius: 18px;
+}
+
+/* Input styling */
+.form-control {
+  height: 45px;
+  border-radius: 10px;
+}
+
+/* Button style (Peach Theme) */
+.btn-login {
+  background-color: #ff9e80;
+  color: white;
+  height: 45px;
+  border-radius: 10px;
+  font-weight: 600;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-login:hover {
+  background-color: #ff7f5c;
+}
+
+/* Links */
+a {
+  color: #ff7f5c;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.product-card {
+
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  background: #fff;
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* IMAGE BIG + COVER STYLE */
+.product-img {
+  height: 250px;
+  overflow: hidden;
+}
+
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* makes image fill nicely */
+  transition: 0.4s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+/* BUTTON STYLE */
+.add-btn {
+  background: #e58dbb;
+  color: white;
+  border-radius: 25px;
+  padding: 8px 25px;
+}
+
+.add-btn:hover {
+  background: #0097a7;
+  color: white;
+}
+
+
+
+
+
+
+
+
+
+
+.product-card {
+  border: none;
+  border-radius: 14px;
+  transition: 0.3s;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+
+.product-img {
+  height: 230px;
+  object-fit: cover;
+}
+
+.cart-btn {
+  background: #ff6f91;
+  color: white;
+  padding: 7px 20px;
+  border-radius: 20px;
+}
+
+.cart-btn:hover {
+  background: #ff4f75;
+  color: white;
+}
+
+
+
+
+
+.about-banner {
+  height: 45vh;
+  
+}
+
+.about-img {
+  border-radius: 14px;
+}
+
+
+.about-values {
+  background: #fff7f5;
+}
+
+.value-box {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.value-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+
+.about-strip {
+  background: #fde4de;
+  font-weight: 500;
+}
+
+.about-btn {
+  background: #d97b66;
+  color: white;
+  padding: 10px 26px;
+  border-radius: 25px;
+}
+
+.about-btn:hover {
+  background: #c65f4b;
+  color: white;
+}
+
+
+
+
+
+.footer-peach {
+  background: linear-gradient(135deg, #d88c7a, #c96f5c);
+  color: white;
+  margin-top: auto;
+}
+
+
+.footer-link {
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  transform: translateX(5px);
+}
+
+
+
